@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CashKitty</title>
+  <link rel="stylesheet" href="styles.css" />
+ 
+</head>
+<body class="dashboard-body">
+  <header class="dashboard-header">
+    <h1 class="logo">CashKitty</h1>
+    <div class="user-info">
+      <span id="user-name">Welcome, @usern ame</span>
+      <button id="logout-btn">Logout</button>
+    </div>
+  </header>
+
+  <main class="dashboard-main">
+    <section class="categories">
+      <h2>Your Budget Categories</h2>
+      <div class="category-grid">
+        <div class="category-card default">Food</div>
+        <div class="category-card default">Rent</div>
+        <div class="category-card default">Utilities</div>
+
+        <div class="category-card custom hover-card">
+          <span>Add / Edit Categories</span>
+          <div class="hover-menu">
+            <button onclick="addCategory()">Add</button>
+            <button onclick="editCategory()">Edit</button>
+            <button onclick="deleteCategory()">Delete</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    
+    
+
+    function addCategory() {
+      alert("Add Category clicked!");
+    }
+
+    function editCategory() {
+      alert("Edit Category clicked!");
+    }
+
+    function deleteCategory() {
+      alert("Delete Category clicked!");
+    }
+
+    document.getElementById("logout-btn").onclick = () => {
+      window.location.href = "login.html";
+    };
+
+
+
+  </script>
+  
+</body> <script defer src="home.js"></script>
+</html>
