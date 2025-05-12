@@ -164,4 +164,17 @@ button:hover {
     cursor: pointer;
   }
   
-
+  #confirm-error {
+    color: red;
+    font-size: 0.9rem;
+    margin-top: 0.25rem;
+  }
+  
+  .forgot-link {
+    margin-top: 0.5rem;
+  }
+  
+  .forgot-link a {
+    color: #f39fbb;
+    text-decoration: none;
+  }
