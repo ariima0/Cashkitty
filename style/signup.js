@@ -4,10 +4,14 @@ document.getElementById('signup-form').addEventListener('submit', function (e) {
     const usernameInput = document.getElementById('username');
     const passwordInput = document.getElementById('password');
     const confirmPassword = document.getElementById('confirm-password').value.trim();
+    const currency = document.getElementById('currency').value;
+    
     const usernameError = document.getElementById('username-error');
     const passwordError = document.getElementById('password-error');
     const confirmError = document.getElementById('confirm-error');
     
+    
+
     const username = usernameInput.value.trim();
     const password = passwordInput.value.trim(); 
   
@@ -21,9 +25,8 @@ document.getElementById('signup-form').addEventListener('submit', function (e) {
     const hasUppercase = /[A-Z]/.test(password);
     const hasNumber = /\d/.test(password);
   
-    
-    usernameError.textContent = 'Incorrect username';
-    passwordError.textContent = 'Incorrect Password';
+    usernameError.textContent = '';
+    passwordError.textContent = '';
     confirmError.textContent = '';
 
     if (usernameTaken) {
@@ -35,12 +38,16 @@ document.getElementById('signup-form').addEventListener('submit', function (e) {
       passwordError.textContent = 'Password must have at least one capital letter and one number.';
       return;
     }
-  
-    console.log('New user saved:', { username, password }); 
-
-    users.push({ username, password });
+    
+    if (password !== confirmPassword) {
+      confirmError.textContent = "Passwords don't match!";
+      return;
+  }
+    
+    users.push({ username, password, currency });
     localStorage.setItem('users', JSON.stringify(users));
   
+    console.log('New user saved:', { username, password, currency }); 
     alert('Signup successful! You can now log in.');
     window.location.href = 'login.html';
   });
