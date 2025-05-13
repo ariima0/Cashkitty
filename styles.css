@@ -21,8 +21,14 @@ body {
 }
 
 .logo {
-    color: #f192d5;
-    font-size: 2rem;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    background: linear-gradient(to right, #fab3f6, #f176d3);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     margin-bottom: 0.5rem;
 }
 
@@ -90,7 +96,10 @@ button:hover {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #f192d5;
+    background-image: url(images/catbanner.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     padding: 1rem 2rem;
     color: white;
     position: fixed;
@@ -98,6 +107,8 @@ button:hover {
     left: 0%;
     right: 0%;
     z-index: 100;
+    justify-content: space-between;
+    font-family: 'Segoe UI', sans-serif;
   }
 
    .dashboard-main {
@@ -111,16 +122,29 @@ button:hover {
     align-items: center;
     gap: 1rem;
   }
+
+  #user-name, #user-currency {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #fff;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+  }
   
   #logout-btn {
     padding: 6px 12px;
-    background-color: white;
-    color: #f192d5;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
+    background-color: rgb(247, 165, 219);
+    color: #ffffff;
+    border: 1px solid rgba(247, 187, 229, 0.966);
+    border-radius: 20px;
+    font-weight: 600;
+    backdrop-filter: blur(5px);
+    transition: all 0.3s;
   }
   
+
+  #logout-btn:hover {
+    background: rgb(252, 127, 210);
+  }
  
   
   .categories h2 {
