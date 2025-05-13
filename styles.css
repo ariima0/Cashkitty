@@ -83,6 +83,7 @@ button:hover {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
+    min-height: 100vh;
   }
   
   .dashboard-header {
@@ -92,8 +93,19 @@ button:hover {
     background-color: #f192d5;
     padding: 1rem 2rem;
     color: white;
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    right: 0%;
+    z-index: 100;
   }
-  
+
+   .dashboard-main {
+    padding: 6rem 2rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
   .user-info {
     display: flex;
     align-items: center;
@@ -109,9 +121,7 @@ button:hover {
     cursor: pointer;
   }
   
-  .dashboard-main {
-    padding: 2rem;
-  }
+ 
   
   .categories h2 {
     margin-bottom: 1rem;
@@ -121,7 +131,7 @@ button:hover {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
     gap: 1rem;
-  }
+  } 
   
   .category-card {
     padding: 1rem;
@@ -131,7 +141,7 @@ button:hover {
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
     font-weight: bold;
     position: relative;
-    cursor: default;
+    transition: all 0.3s ease;
   }
   
   .hover-card {
