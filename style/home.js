@@ -31,3 +31,6 @@ if (user.currency && currencyElement) {
 });
 
 
+document.getElementById("logout-btn").onclick = () => {
+  window.location.href = "login.html";
+};
