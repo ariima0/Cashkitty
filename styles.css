@@ -147,8 +147,11 @@ button:hover {
   }
  
   
+  
   .categories h2 {
     margin-bottom: 1rem;
+    color: #f356b7;
+    font: bold;
   }
   
   .category-grid {
