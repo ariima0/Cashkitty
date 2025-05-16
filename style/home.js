@@ -34,3 +34,44 @@ if (user.currency && currencyElement) {
 document.getElementById("logout-btn").onclick = () => {
   window.location.href = "login.html";
 };
+
+
+document.addEventListener("DOMContentLoaded", () => {
+  const expenseButtons = document.querySelectorAll(".add-expense-btn");
+
+  expenseButtons.forEach((btn) => {
+    const card = btn.closest(".category-card");
+    const category = card.dataset.category;
+
+    
+    const totalDisplay = document.createElement("p");
+    totalDisplay.className = "total-display";
+    card.appendChild(totalDisplay);
+
+    
+    let total = parseFloat(localStorage.getItem(`expense-${category}`)) || 0;
+    updateDisplay();
+
+    btn.addEventListener("click", () => {
+      let input = prompt(`Enter an your money for ${category}:\n`);
+
+      if (input === null) return; 
+
+      input = input.trim();
+
+      const amount = parseFloat(input);
+      if (isNaN(amount)) {
+        alert("Enter a valid number.");
+        return;
+      }
+
+      total += amount;
+      localStorage.setItem(`expense-${category}`, total);
+      updateDisplay();
+    });
+
+    function updateDisplay() {
+      totalDisplay.textContent = `Total: ${total.toFixed(2)}`;
+    }
+  });
+});
