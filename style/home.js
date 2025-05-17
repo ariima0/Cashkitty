@@ -41,7 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   expenseButtons.forEach((btn) => {
     const card = btn.closest(".category-card");
-    const category = card.dataset.category;
+    const category = card.dataset.catergory;
 
     
     const totalDisplay = document.createElement("p");
