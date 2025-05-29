@@ -215,3 +215,108 @@ button:hover {
     color: #f39fbb;
     text-decoration: none;
   }
+
+
+  .corner-card {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background-color: #f8c6e5;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  z-index: 10;
+  text-align: center;
+}
+
+
+
+.category-card {
+  position: relative;
+  padding: 1rem;
+  background-color: #fff0f5;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+.dots-btn {
+  display: none;
+  position: absolute;
+  top: 2px;
+  right: 3px;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  opacity: 0.7;
+  color: #f176d3;
+  padding: 2px 4px;
+  z-index: 10;
+  transition: all 0.3s ease;
+  width: 20px;
+  height: 20px;
+}
+
+
+.category-card:hover .dots-btn {
+  display: block;
+  opacity: 0.8;
+}
+
+.dots-btn:hover {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 24px;
+  background: white;
+  border: 1px solid #f192d5;
+  border-radius: 4px;
+  z-index: 20;
+  padding: 4px 0;
+  min-width: 100px;
+  box-shadow: 0 2px 8px;
+}
+
+.dropdown.show {
+  display: block;
+}
+.dropdown button {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 3px 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+
+
+
+.dropdown button:hover {
+  background: #fff0f5;
+  color: #f192d5;
+}
+
+
+
+.hover-card button {
+  background: #ee94be;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 2px;
+}
+.hover-card button:hover {
+  background: #fca3be;
+}
