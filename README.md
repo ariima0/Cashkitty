@@ -1,0 +1,3 @@
+CashKitty is a budget tracking application designed to help users manage their personal finances by recording income and expenses, categorizing transactions, and visualizing spending habits. 
+
+To run the project locally, first clone the repository from GitHub, then open terminal and navigate to the backend by using cd bckend. Start the server by running node server.js, and open your browser to http://localhost:3001 to access the app. The application provides a simple interface for tracking financial activity, making it easier to stay on top of your budget goals and understand where your money goes. Whether you're saving for something important or just trying to avoid overspending, CashKitty offers a clear and practical way to take control of your finances.
