@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CashKitty</title>
+  <link rel="stylesheet" href="/styles.css" />
+ 
+</head>
+<body class="dashboard-body">
+  <header class="dashboard-header">
+    <h1 class="logo">CashKitty</h1>
+    <div class="user-info">
+      <span id="user-name"></span>
+      <span id="user-currency"></span> 
+      <button id="logout-btn">Logout</button>
+      <div class="category-card custom hover-card">
+          <span>Add Categories</span>
+          <div class="hover-menu">
+            <button onclick="addCategory()">Add</button>
+          </div>
+      
+
+    </div>
+  </header>
+
+
+<div class="recurring-card" id="recurring-card">
+  <span>Recurring Expenses</span>
+  <div class="hover-menu">
+    <button id="recurring-add-btn">Add</button>
+    <button id="recurring-delete-btn">Delete</button>
+  </div>
+</div>
+
+
+  <main class="dashboard-main">
+    <section class="categories">
+      <h2>Your Budget Categories</h2>
+      <div class="category-grid">
+        <div class="category-card default" data-category="Food">Food
+
+           <button class="add-expense-btn">Add Expense</button>
+        </div>
+        <div class="category-card default" data-category="Rent">Rent
+
+          <button class="add-expense-btn">Add Expense</button>
+        </div>
+
+        <div class="category-card default" data-category ="Utilities">Utilities
+
+          <button class="add-expense-btn">Add Expense</button>
+        </div>
+</div>
+      <section class="monthly-report">
+  <h2>Monthly Spending Report</h2>
+  <canvas id="monthlyReportChart" width="600" height="300"></canvas>
+</section>
+
+    </section>
+
+    
+  </main>
+  
+</body> <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script defer src="style/home.js"></script>
+</html>
